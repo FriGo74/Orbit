@@ -4,6 +4,15 @@
   <b>ＯＲＢＩＴ</b>
 </p>
 <h4 align="center">Blockchain Transactions Investigation Tool</h4>
+
+> **Community-maintained fork.** This is a fork of the original
+> [s0md3v/Orbit](https://github.com/s0md3v/Orbit) by Somdev Sangwan,
+> unmaintained since 2022. This fork keeps the original **GPL-3.0** license and
+> authorship intact and modernizes it for current Python (3.8–3.13): it makes
+> the `requests` dependency explicit, adds `pyproject.toml` packaging with an
+> `orbit` console entry point, wraps the script body in a `main()` (fixing a
+> crash when run with no target address), and adds CI. The tool's behaviour and
+> CLI flags are unchanged; the fork remains open under GPL-3.0.
 <p align="center">
   <a href="https://github.com/s0md3v/Orbit/releases">
     <img src="https://img.shields.io/github/release/s0md3v/Orbit.svg">

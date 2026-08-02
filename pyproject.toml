@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orbit-blockchain"
+version = "2.1.0"
+description = "Orbit — a blockchain (Bitcoin) transaction investigation tool (community-maintained fork)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0-only" }
+keywords = ["bitcoin", "blockchain", "osint", "investigation", "forensics", "graph"]
+authors = [{ name = "Somdev Sangwan (s0md3v)" }]
+maintainers = [{ name = "FriGo74" }]
+dependencies = ["requests"]
+classifiers = [
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+]
+
+[project.scripts]
+orbit = "orbit:main"
+
+[project.urls]
+Homepage = "https://github.com/FriGo74/Orbit"
+"Original project" = "https://github.com/s0md3v/Orbit"
+
+[tool.setuptools]
+py-modules = ["orbit"]
+
+[tool.setuptools.packages.find]
+include = ["core*"]
